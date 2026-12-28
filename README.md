@@ -118,3 +118,5 @@ GAEB DA XML 3.2, GAEB DA XML 3.3, GAEB 90, X81, X82, X83, X84, X86, D83, D84, Le
 ## Registry & Directory Links
 
 - Glama MCP Connector: https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp
+
+[![M8ven Score](https://m8ven.ai/badge/mcp/gledpalii-gaeb-din276-mcp-6397fm?v=47493dbc75e1a30f3fbc5ab00e594ce3)](https://m8ven.ai/mcp/gledpalii-gaeb-din276-mcp-6397fm?s=readme)
