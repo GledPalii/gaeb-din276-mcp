@@ -1,6 +1,6 @@
 # GAEB XML & DIN 276:2018-12 — German Construction Tender MCP Server
 
-[![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp)
+
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GAEB%20XML%20%26%20DIN%20276&connectorUrl=https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dbau-mcp%2Fgaeb-din276-mcp-server)
 
 **The first deterministic Model Context Protocol (MCP) server built specifically for German AVA construction tendering (*Ausschreibung, Vergabe, Abrechnung*).**
