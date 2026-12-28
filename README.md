@@ -1,5 +1,8 @@
 # GAEB XML & DIN 276:2018-12 — German Construction Tender MCP Server
 
+[![Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GAEB%20XML%20%26%20DIN%20276&connectorUrl=https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dbau-mcp%2Fgaeb-din276-mcp-server)
+
 **The first deterministic Model Context Protocol (MCP) server built specifically for German AVA construction tendering (*Ausschreibung, Vergabe, Abrechnung*).**
 
 Live Hosted Remote MCP Server on Apify Store: **[apify.com/bau-mcp/gaeb-din276-mcp-server](https://apify.com/bau-mcp/gaeb-din276-mcp-server)**
@@ -28,9 +31,28 @@ Give Claude, ChatGPT, Cursor, Windsurf, LangChain, CrewAI, or custom ConTech AI 
 
 ## Quick Connect (Streamable HTTP Remote MCP)
 
-Get your free API token on [Apify](https://apify.com/bau-mcp/gaeb-din276-mcp-server) (Free tier includes $5/month of platform credit — up to 250 GAEB parses free).
+### 1-Click OAuth 2.1 Connect (Recommended — No API Token Needed)
 
-### Claude Desktop / Cursor / Windsurf (`mcpServers` JSON)
+[![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GAEB%20XML%20%26%20DIN%20276&connectorUrl=https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dbau-mcp%2Fgaeb-din276-mcp-server)
+
+**Remote MCP Endpoint (OAuth 2.1):**
+```
+https://mcp.apify.com/?tools=bau-mcp/gaeb-din276-mcp-server
+```
+
+```json
+{
+  "mcpServers": {
+    "gaeb-din276": {
+      "url": "https://mcp.apify.com/?tools=bau-mcp/gaeb-din276-mcp-server"
+    }
+  }
+}
+```
+
+### Bearer Token Alternative (Claude Desktop / Cursor / Windsurf)
+
+Get your free API token on [Apify](https://apify.com/bau-mcp/gaeb-din276-mcp-server) (Free tier includes $5/month of platform credit — up to 250 GAEB parses free).
 
 ```json
 {
@@ -73,6 +95,20 @@ asyncio.run(main())
 | 1 | **Schmidt Tief- und Hochbau AG** | 178,501.80 | 0.00 (0.0%) | 1 | 4 | FEHLER |
 | 2 | **Müller Bau GmbH** | 186,090.00 | +7,588.20 (+4.3%) | 0 | 0 | OK |
 | 3 | **Weber Premium Bau GmbH** | 202,700.00 | +24,198.20 (+13.6%) | 0 | 1 | OK |
+
+---
+
+## Deutsch: AVA- & GAEB-MCP-Server für das deutsche Bauwesen
+
+Dieser deterministische Remote-MCP-Server verbindet KI-Assistenten (Claude, ChatGPT, Cursor, Windsurf) direkt mit prüfsicheren Werkzeugen für die **Ausschreibung, Vergabe und Abrechnung (AVA)**:
+
+- **GAEB-LV-Parser (`parse_gaeb_boq`):** Exakte Auswertung von **GAEB DA XML (3.1 / 3.2 / 3.3 — X81–X89)** sowie **GAEB 90 (D81–D86)** mit `Decimal`-Genauigkeit (`ROUND_HALF_UP`).
+- **VOB/A- & Qualitätsprüfung (`audit_gaeb_compliance`):** 12-Punkte-Prüfung auf fehlende Pflichtpreise, `0,01 EUR`-Mischkalkulation, XML-IDs, OZ-Struktur und Summenkontrolle.
+- **Preisspiegel & Angebotsvergleich (`compare_gaeb_bids`):** Automatischer Bietervergleich (X84/D84 gegen X82/X83) inkl. Erkennung von Spekulationspreisen und Mengenänderungen sowie Excel-CSV-Export (`export_preisspiegel_csv`).
+- **GAEB-X84-Angebotserstellung (`generate_gaeb_x84_bid`):** Erzeugt valide X84-Angebotsdateien aus X83-Ausschreibungen inkl. Netto-, MwSt.- und Bruttosummen.
+- **DIN 276:2018-12 & HOAI (`classify_and_validate_din276`, `lookup_din276_code`):** Zuordnung der Kostengruppen KG 100–800, Erkennung veralteter DIN-276-2008-Zuordnungen und Berechnung der anrechenbaren Kosten nach HOAI (KG 300 + KG 400).
+
+**Direktverbindung via OAuth 2.1:** `https://mcp.apify.com/?tools=bau-mcp/gaeb-din276-mcp-server`
 
 ---
 
