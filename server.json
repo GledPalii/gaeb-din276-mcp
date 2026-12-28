@@ -3,7 +3,7 @@
   "name": "io.github.GledPalii/gaeb-din276-mcp",
   "title": "GAEB XML & DIN 276 German Construction Tender MCP",
   "description": "German construction MCP: GAEB DA XML/90, VOB/A audit, Preisspiegel, X84 bids & DIN 276:2018-12.",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://apify.com/bau-mcp/gaeb-din276-mcp-server",
   "repository": {
     "url": "https://github.com/GledPalii/gaeb-din276-mcp",
@@ -12,12 +12,11 @@
   "remotes": [
     {
       "type": "streamable-http",
-      "url": "https://bau-mcp--gaeb-din276-mcp-server.apify.actor/mcp",
+      "url": "https://mcp.apify.com/?tools=bau-mcp/gaeb-din276-mcp-server",
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <YOUR_APIFY_TOKEN> (get a free token on apify.com/bau-mcp/gaeb-din276-mcp-server)",
-          "isRequired": true,
+          "description": "Bearer followed by your Apify API token. Not needed if your client signs in with OAuth.",
           "isSecret": true
         }
       ]
