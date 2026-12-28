@@ -114,3 +114,7 @@ Dieser deterministische Remote-MCP-Server verbindet KI-Assistenten (Claude, Chat
 
 ## Keywords (DE / EN)
 GAEB DA XML 3.2, GAEB DA XML 3.3, GAEB 90, X81, X82, X83, X84, X86, D83, D84, Leistungsverzeichnis, Ausschreibung, Preisspiegel, Mischkalkulation, VOB/A, DIN 276:2018-12, Kostengruppen KG 100-800, HOAI anrechenbare Kosten, ORCA AVA, RIB iTWO, California.pro, German ConTech MCP Server.
+
+## Registry & Directory Links
+
+- Glama MCP Connector: https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp
