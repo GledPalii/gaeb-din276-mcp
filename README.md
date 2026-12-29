@@ -115,6 +115,11 @@ Dieser deterministische Remote-MCP-Server verbindet KI-Assistenten (Claude, Chat
 ## Keywords (DE / EN)
 GAEB DA XML 3.2, GAEB DA XML 3.3, GAEB 90, X81, X82, X83, X84, X86, D83, D84, Leistungsverzeichnis, Ausschreibung, Preisspiegel, Mischkalkulation, VOB/A, DIN 276:2018-12, Kostengruppen KG 100-800, HOAI anrechenbare Kosten, ORCA AVA, RIB iTWO, California.pro, German ConTech MCP Server.
 
+## More AI-First Commercial MCP Servers by BAU MCP
+
+- **App Store & Google Play Reviews & Intelligence MCP:** [apify.com/bau-mcp/app-store-google-play-mcp](https://apify.com/bau-mcp/app-store-google-play-mcp) — Unified iOS & Android reviews, 8-category 1–3★ pain points, version regression alerts, and competitor matrices.
+- **US Mortgage MISMO 3.4 XML & CFPB TRID Compliance MCP:** [apify.com/bau-mcp/mismo-trid-mortgage-mcp](https://apify.com/bau-mcp/mismo-trid-mortgage-mcp) — Deterministic ULAD DU/LPA audits, PITI/DTI/LTV math, CFPB TRID LE vs CD tolerance cures, and 2026 QM checks.
+
 ## Registry & Directory Links
 
 - Glama MCP Connector: https://glama.ai/mcp/connectors/io.github.GledPalii/gaeb-din276-mcp
