@@ -2,6 +2,8 @@
 
 
 [![Add to Claude](https://img.shields.io/badge/Add_to-Claude-D97757?logo=claude&logoColor=white)](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=GAEB%20XML%20%26%20DIN%20276&connectorUrl=https%3A%2F%2Fmcp.apify.com%2F%3Ftools%3Dbau-mcp%2Fgaeb-din276-mcp-server)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gledpalii-gaeb-din276-mcp-53516a02/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gledpalii-gaeb-din276-mcp-53516a02)
+
 
 **The first deterministic Model Context Protocol (MCP) server built specifically for German AVA construction tendering (*Ausschreibung, Vergabe, Abrechnung*).**
 
